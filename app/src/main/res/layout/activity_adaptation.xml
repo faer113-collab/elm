@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Адаптация ДПКВ (MT20U)"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <Button android:id="@+id/btnStep1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ШАГ 1: Открыть сессию (81)" android:backgroundTint="#2196F3" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnStep2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ШАГ 2: Запустить обучение (302C07FF)" android:backgroundTint="#FF9800" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnStep3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ШАГ 3: Остановить обучение (302C00)" android:backgroundTint="#4CAF50" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnStep4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ШАГ 4: Закрыть сессию (82)" android:backgroundTint="#F44336" android:layout_marginTop="4dp"/>
+
+    <TextView android:id="@+id/tvInstructions" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Выполняйте шаги по порядку." android:padding="8dp" android:textSize="14sp" android:textStyle="bold"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:background="#1E1E1E">
+        <TextView android:id="@+id/tvAdaptationLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textColor="#00FF00" android:fontFamily="monospace" android:textSize="11sp"/>
+    </ScrollView>
+
+    <Button android:id="@+id/btnBack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Назад" android:layout_marginTop="8dp"/>
+</LinearLayout>

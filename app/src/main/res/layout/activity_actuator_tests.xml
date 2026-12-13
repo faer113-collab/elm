@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Тесты механизмов"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Выберите тест:" />
+    <Spinner android:id="@+id/spinnerActuatorTests" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/btnStartActuator" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="▶️ Запустить тест" android:layout_marginTop="8dp" android:backgroundTint="#4CAF50"/>
+    <Button android:id="@+id/btnStopActuator" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="⏹ Остановить все тесты" android:layout_marginTop="4dp" android:backgroundTint="#CF6679"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:background="#1E1E1E">
+        <TextView android:id="@+id/tvActuatorLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textColor="#00FF00" android:fontFamily="monospace" android:textSize="11sp"/>
+    </ScrollView>
+
+    <Button android:id="@+id/btnBackActuator" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Назад" android:layout_marginTop="8dp"/>
+</LinearLayout>

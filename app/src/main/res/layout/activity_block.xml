@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:id="@+id/tvBlockTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Управление блоком" android:textSize="20sp" android:textStyle="bold" android:gravity="center" android:layout_marginBottom="12dp"/>
+
+    <Button android:id="@+id/btnReadDtc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Читать ошибки (DTC)"/>
+    <Button android:id="@+id/btnClearDtc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Сбросить ошибки" android:layout_marginTop="4dp"/>
+    
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Процедуры (Плагины):" android:layout_marginTop="8dp" android:textStyle="bold"/>
+    <Button android:id="@+id/btnAdaptDpkv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Адаптация ДПКВ" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnAdaptThrottle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Адаптация Дросселя" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnResetEcu" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Сброс ЭБУ (Reset)" android:layout_marginTop="4dp"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:background="#1E1E1E">
+        <TextView android:id="@+id/tvBlockLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textColor="#00FF00" android:fontFamily="monospace" android:textSize="11sp"/>
+    </ScrollView>
+
+    <Button android:id="@+id/btnBack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Назад" android:layout_marginTop="8dp"/>
+</LinearLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прокачка ABS"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvBlockType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Тип блока: не определен"
+        android:textStyle="bold"
+        android:textColor="#FF5722"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Определите блок и сбросьте ошибки"
+        android:textStyle="bold"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnDetectAbs" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Определить блок" android:textSize="12sp"/>
+        <Button android:id="@+id/btnClearAbsDtc" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Сбросить ошибки" android:textSize="12sp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Запустите насос и откройте клапаны"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnStartAbsPump" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Запустить насос" android:textSize="12sp" android:backgroundTint="#4CAF50"/>
+        <Button android:id="@+id/btnStopAbsAll" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Остановить всё" android:textSize="12sp" android:backgroundTint="#F44336"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnFl" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="FL (перед.лев)" android:textSize="10sp"/>
+        <Button android:id="@+id/btnFr" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="FR (перед.прав)" android:textSize="10sp"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnRl" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="RL (задн.лев)" android:textSize="10sp"/>
+        <Button android:id="@+id/btnRr" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="RR (задн.прав)" android:textSize="10sp"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠️ Не держите насос включенным > 15 сек!"
+        android:textColor="#F44336"
+        android:textSize="12sp"
+        android:layout_marginTop="8dp"/>
+
+    <ScrollView android:id="@+id/scrollViewAbsLog" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:background="#1E1E1E">
+        <TextView android:id="@+id/tvAbsLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textColor="#00FF00" android:fontFamily="monospace" android:textSize="11sp"/>
+    </ScrollView>
+
+    <Button android:id="@+id/btnBackAbs" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Назад" android:layout_marginTop="8dp"/>
+</LinearLayout>

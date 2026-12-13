@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Диагностика SRS (Подушки)"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvSrsBlockInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SRS Паспорт: не прочитан"
+        android:textStyle="bold"
+        android:textColor="#FF5722"
+        android:layout_marginBottom="8dp"/>
+
+    <Button android:id="@+id/btnInitSrs" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="1. Инициализировать SRS (0x58)" android:backgroundTint="#9C27B0" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnReadSrsDtc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="2. Читать ошибки SRS" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnClearSrsDtc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="3. Сбросить ошибки SRS" android:backgroundTint="#F44336" android:layout_marginTop="4dp"/>
+    <Button android:id="@+id/btnBackSrs" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Назад" android:layout_marginTop="8dp"/>
+
+    <ScrollView android:id="@+id/scrollViewSrsLog" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:background="#1E1E1E">
+        <TextView android:id="@+id/tvSrsLog" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:textColor="#00FF00" android:fontFamily="monospace" android:textSize="11sp"/>
+    </ScrollView>
+</LinearLayout>
